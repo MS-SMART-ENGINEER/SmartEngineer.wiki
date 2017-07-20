@@ -11,7 +11,11 @@
 1. create-react-app my-app --scripts-version=react-scripts-ts
 1. 如果出现 scan dir no permission之类错误，进入C:\Users\用户名\.config\configstore，删除所有文件后重试
 
+Sublime Text 3相关的React.js插件
+https://segmentfault.com/a/1190000003698071
+
 部分参考：
+https://zhongsp.gitbooks.io/typescript-handbook/content/doc/handbook/tutorials/React.html
 https://zhuanlan.zhihu.com/p/27656067  
 https://www.zhihu.com/question/38838053
 
