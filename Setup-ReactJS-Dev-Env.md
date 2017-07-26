@@ -19,3 +19,6 @@ https://zhongsp.gitbooks.io/typescript-handbook/content/doc/handbook/tutorials/R
 https://zhuanlan.zhihu.com/p/27656067  
 https://www.zhihu.com/question/38838053
 
+
+import MuiThemeProvider from 'material-ui/styles/MuiThemeProvider';
+报错解决方案：https://stackoverflow.com/questions/37186500/how-to-setup-material-ui-for-react-with-typescript
